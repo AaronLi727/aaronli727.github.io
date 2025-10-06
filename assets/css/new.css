@@ -1,197 +1,125 @@
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  border: 0;
-  font-size: 100%;
-  font: inherit;
-  vertical-align: baseline;
 }
 
-.portfolio-body {
-  background-image: url("../../images/bw.png");
-}
-
-#main,
-.project-gallery {
-  -moz-transition: -moz-filter 0.5s ease, -webkit-filter 0.5s ease, -ms-filter 0.5s ease, -moz-filter 0.5s ease;
-  -webkit-transition: -moz-filter 0.5s ease, -webkit-filter 0.5s ease, -ms-filter 0.5s ease, -webkit-filter 0.5s ease;
-  -ms-transition: -moz-filter 0.5s ease, -webkit-filter 0.5s ease, -ms-filter 0.5s ease, -ms-filter 0.5s ease;
-  transition: -moz-filter 0.5s ease, -webkit-filter 0.5s ease, -ms-filter 0.5s ease, filter 0.5s ease;
-  display: -moz-flex;
-  display: -webkit-flex;
-  display: -ms-flex;
-  display: flex;
-  -moz-flex-wrap: wrap;
-  -webkit-flex-wrap: wrap;
-  -ms-flex-wrap: wrap;
-  flex-wrap: wrap;
-  -webkit-tap-highlight-color: rgba(255, 255, 255, 0);
-}
-
-#main .thumb,
-.project-gallery .project-card {
-  -moz-transition: opacity 1.25s ease-in-out;
-  -webkit-transition: opacity 1.25s ease-in-out;
-  -ms-transition: opacity 1.25s ease-in-out;
-  transition: opacity 1.25s ease-in-out;
-  pointer-events: auto;
-  -webkit-tap-highlight-color: rgba(255, 255, 255, 0);
-  opacity: 1;
-  overflow: hidden;
-  position: relative;
-  -moz-transition-delay: 2.525s;
-  -webkit-transition-delay: 2.525s;
-  -ms-transition-delay: 2.525s;
-  transition-delay: 2.525s;
-  height: calc(40vh - 2em);
-  min-height: 20em;
-  width: 25%;
-}
-
-#main .thumb > .image,
-.project-card > .project-image {
-  -webkit-tap-highlight-color: rgba(255, 255, 255, 0);
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  border: 0;
-  cursor: pointer;
+html,
+body {
   height: 100%;
-  left: 0;
-  outline: 0;
-  position: absolute;
-  top: 0;
-  width: 100%;
 }
 
-#main .thumb > .text,
-.project-card > .project-summary {
-  pointer-events: none;
-  bottom: 1.875em;
-  font-size: 0.8em;
-  left: 2.1875em;
-  margin: 0;
-  position: absolute;
-  z-index: 1;
-  color: white;
-  padding: 10px;
+body.portfolio-body {
+  background-color: #f7f7f7;
+  color: #1a1a1a;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.6;
 }
 
-.project-summary--dark {
-  color: black;
-}
-
-.project-summary--light {
-  color: white;
-}
-
-.project-image--resume {
-  background-image: url("../../images/tyler1.JPG");
-}
-
-.project-image--invitations {
-  background-image: url("../../images/emails.png");
-}
-
-.project-image--phoarchitects {
-  background-image: url("../../images/phoarch.png");
-}
-
-.project-image--stockers {
-  background-image: url("../../images/rocket.png");
-}
-
-.footer {
-  position: relative;
-  min-height: 50px;
-  padding: 20px 50px;
+.minimal-wrapper {
+  margin: 0 auto;
+  max-width: 720px;
+  padding: 64px 24px 96px;
   display: flex;
-  justify-content: center;
-  align-items: center;
   flex-direction: column;
+  gap: 64px;
 }
 
-.far,
-.fab {
-  color: gray;
-}
-
-.social-icon,
-.menu {
-  position: relative;
+.intro-section {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 10px 0;
-  flex-wrap: wrap;
-  padding: 0;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.social-icon__item,
-.menu__item {
+.intro-title {
+  font-size: 2.5rem;
+  letter-spacing: -0.03em;
+}
+
+.intro-text {
+  font-size: 1rem;
+  max-width: 36ch;
+}
+
+.resume-link {
+  align-self: flex-start;
+  color: #1a1a1a;
+  border-bottom: 1px solid #1a1a1a;
+  padding-bottom: 4px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.resume-link:hover,
+.resume-link:focus {
+  opacity: 0.7;
+}
+
+.section-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.projects-list,
+.contact-links {
   list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
 }
 
-.social-icon__link {
-  font-size: 2rem;
-  color: #fff;
-  margin: 0 10px;
-  display: inline-block;
-  transition: 0.5s;
+.project-link {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-decoration: none;
+  color: inherit;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(26, 26, 26, 0.1);
 }
 
-.social-icon__link:hover {
-  transform: translateY(-10px);
+.project-link:hover,
+.project-link:focus {
+  border-bottom-color: rgba(26, 26, 26, 0.3);
 }
 
-@media screen and (max-width: 1680px) {
-  #main .thumb,
-  .project-gallery .project-card {
-    -moz-transition-delay: 2.075s;
-    -webkit-transition-delay: 2.075s;
-    -ms-transition-delay: 2.075s;
-    transition-delay: 2.075s;
-    height: calc(40vh - 2em);
-    min-height: 20em;
-    width: 33.33333%;
+.project-list-item:last-child .project-link {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.project-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.project-note {
+  font-size: 0.95rem;
+  color: rgba(26, 26, 26, 0.75);
+}
+
+.contact-links li a {
+  text-decoration: none;
+  color: inherit;
+  padding-bottom: 4px;
+  border-bottom: 1px solid transparent;
+}
+
+.contact-links li a:hover,
+.contact-links li a:focus {
+  border-bottom-color: rgba(26, 26, 26, 0.5);
+}
+
+@media (max-width: 600px) {
+  .minimal-wrapper {
+    padding: 48px 20px 72px;
+    gap: 48px;
   }
-}
 
-@media screen and (max-width: 1280px) {
-  #main .thumb,
-  .project-gallery .project-card {
-    -moz-transition-delay: 1.625s;
-    -webkit-transition-delay: 1.625s;
-    -ms-transition-delay: 1.625s;
-    transition-delay: 1.625s;
-    height: calc(40vh - 2em);
-    min-height: 20em;
-    width: 50%;
-  }
-}
-
-@media screen and (max-width: 980px) {
-  #main .thumb,
-  .project-gallery .project-card {
-    -moz-transition-delay: 2.075s;
-    -webkit-transition-delay: 2.075s;
-    -ms-transition-delay: 2.075s;
-    transition-delay: 2.075s;
-    height: calc(28.57143vh - 1.33333em);
-    min-height: 18em;
-    width: 50%;
-  }
-}
-
-@media screen and (max-width: 480px) {
-  #main .thumb,
-  .project-gallery .project-card {
-    -moz-transition-delay: 1.175s;
-    -webkit-transition-delay: 1.175s;
-    -ms-transition-delay: 1.175s;
-    transition-delay: 1.175s;
-    height: calc(40vh - 2em);
-    min-height: 18em;
-    width: 100%;
+  .intro-title {
+    font-size: 2.1rem;
   }
 }
