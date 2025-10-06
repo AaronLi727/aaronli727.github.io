@@ -101,16 +101,46 @@ body.portfolio-body {
   color: rgba(26, 26, 26, 0.75);
 }
 
-.contact-links li a {
+.contact-links li {
+  display: flex;
+}
+
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   text-decoration: none;
   color: inherit;
-  padding-bottom: 4px;
+  padding: 8px 0;
   border-bottom: 1px solid transparent;
 }
 
-.contact-links li a:hover,
-.contact-links li a:focus {
-  border-bottom-color: rgba(26, 26, 26, 0.5);
+.contact-link:hover,
+.contact-link:focus {
+  border-bottom-color: rgba(26, 26, 26, 0.3);
+}
+
+.contact-links li:last-child .contact-link {
+  padding-bottom: 0;
+}
+
+.contact-icon {
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: #1a1a1a;
+}
+
+.contact-icon svg,
+.contact-icon path {
+  fill: currentColor;
+}
+
+.contact-label {
+  font-size: 0.95rem;
 }
 
 @media (max-width: 600px) {
