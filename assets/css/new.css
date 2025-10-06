@@ -17,37 +17,45 @@ body.portfolio-body {
 }
 
 .minimal-wrapper {
+  min-height: 100vh;
   margin: 0 auto;
-  max-width: 720px;
-  padding: 64px 24px 96px;
-  display: flex;
-  flex-direction: column;
-  gap: 64px;
+  max-width: 960px;
+  padding: 48px 48px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  grid-template-rows: auto auto;
+  gap: 32px;
+  align-content: center;
+  justify-content: center;
 }
 
 .intro-section {
+  grid-column: 1;
+  grid-row: 1 / span 2;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 14px;
+  justify-content: center;
+  max-width: 28rem;
 }
 
 .intro-title {
-  font-size: 2.5rem;
-  letter-spacing: -0.03em;
+  font-size: 2.2rem;
+  letter-spacing: -0.025em;
 }
 
 .intro-text {
-  font-size: 1rem;
-  max-width: 36ch;
+  font-size: 0.95rem;
 }
 
 .resume-link {
   align-self: flex-start;
   color: #1a1a1a;
   border-bottom: 1px solid #1a1a1a;
-  padding-bottom: 4px;
+  padding-bottom: 3px;
   text-decoration: none;
   font-weight: 600;
+  font-size: 0.95rem;
 }
 
 .resume-link:hover,
@@ -56,34 +64,39 @@ body.portfolio-body {
 }
 
 .section-heading {
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
 }
 
-.projects-list,
-.contact-links {
+.projects-section {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+}
+
+.projects-list {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  margin-top: 24px;
+  gap: 16px;
+  margin-top: 16px;
 }
 
 .project-link {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
   text-decoration: none;
   color: inherit;
-  padding-bottom: 24px;
-  border-bottom: 1px solid rgba(26, 26, 26, 0.1);
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(26, 26, 26, 0.15);
 }
 
 .project-link:hover,
 .project-link:focus {
-  border-bottom-color: rgba(26, 26, 26, 0.3);
+  border-bottom-color: rgba(26, 26, 26, 0.35);
 }
 
 .project-list-item:last-child .project-link {
@@ -92,13 +105,27 @@ body.portfolio-body {
 }
 
 .project-name {
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   font-weight: 600;
 }
 
 .project-note {
-  font-size: 0.95rem;
-  color: rgba(26, 26, 26, 0.75);
+  font-size: 0.9rem;
+  color: rgba(26, 26, 26, 0.7);
+}
+
+.contact-section {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+}
+
+.contact-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
 }
 
 .contact-links li {
@@ -108,10 +135,10 @@ body.portfolio-body {
 .contact-link {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   text-decoration: none;
   color: inherit;
-  padding: 8px 0;
+  padding: 4px 0;
   border-bottom: 1px solid transparent;
 }
 
@@ -120,17 +147,13 @@ body.portfolio-body {
   border-bottom-color: rgba(26, 26, 26, 0.3);
 }
 
-.contact-links li:last-child .contact-link {
-  padding-bottom: 0;
-}
-
 .contact-icon {
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   color: #1a1a1a;
 }
 
@@ -139,16 +162,38 @@ body.portfolio-body {
 }
 
 .contact-label {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 880px) {
   .minimal-wrapper {
-    padding: 48px 20px 72px;
+    max-width: 720px;
+    padding: 40px 32px 56px;
+    display: flex;
+    flex-direction: column;
     gap: 48px;
+    min-height: auto;
   }
 
   .intro-title {
-    font-size: 2.1rem;
+    font-size: 2rem;
+  }
+}
+
+@media (max-height: 720px) and (min-width: 881px) {
+  .minimal-wrapper {
+    padding: 32px;
+    gap: 24px;
+  }
+
+  .intro-title {
+    font-size: 2rem;
+  }
+
+  .intro-text,
+  .resume-link,
+  .project-note,
+  .contact-label {
+    font-size: 0.88rem;
   }
 }
