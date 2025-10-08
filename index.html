@@ -10,7 +10,10 @@
     <div class="minimal-wrapper">
       <header class="intro-section">
         <h1 class="intro-title">Aaron Li</h1>
-        <p class="intro-text">Data engineer crafting straightforward, dependable digital experiences.</p>
+        <p class="intro-text">
+          <span class="intro-role">Software engineer lll at Walmart Global Tech.</span>
+          <span class="intro-quote" data-quote-target>Willing to learn something new everyday.</span>
+        </p>
         <a class="resume-link" href="./images/Resume.pdf" target="_blank" rel="noopener">View résumé</a>
       </header>
 
@@ -69,5 +72,19 @@
         </ul>
       </footer>
     </div>
+    <script type="module">
+      const quotes = [
+        "Willing to learn something new everyday.",
+        "Continuous curiosity fuels every release.",
+        "Designing dependable systems through constant learning.",
+        "Improving one iteration at a time.",
+        "Exploring new perspectives to elevate each build."
+      ];
+      const quoteTarget = document.querySelector('[data-quote-target]');
+      if (quoteTarget && quotes.length > 0) {
+        const randomIndex = Math.floor(Math.random() * quotes.length);
+        quoteTarget.textContent = quotes[randomIndex];
+      }
+    </script>
   </body>
 </html>
