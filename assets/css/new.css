@@ -108,8 +108,9 @@ body.portfolio-body {
 }
 
 .experience-meta {
-  font-size: 0.82rem;
-  color: rgba(26, 26, 26, 0.6);
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: rgba(26, 26, 26, 0.45);
 }
 
 .experience-link {
