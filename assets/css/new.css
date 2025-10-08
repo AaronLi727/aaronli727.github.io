@@ -19,12 +19,12 @@ body.portfolio-body {
 .minimal-wrapper {
   min-height: 100vh;
   margin: 0 auto;
-  max-width: 960px;
-  padding: 48px 48px;
+  max-width: 920px;
+  padding: 32px 36px;
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
   grid-template-rows: auto auto;
-  gap: 32px;
+  gap: 24px;
   align-content: center;
   justify-content: center;
 }
@@ -34,21 +34,21 @@ body.portfolio-body {
   grid-row: 1 / span 2;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
   justify-content: center;
-  max-width: 28rem;
+  max-width: 26rem;
 }
 
 .intro-title {
-  font-size: 2.2rem;
-  letter-spacing: -0.025em;
+  font-size: 2.05rem;
+  letter-spacing: -0.02em;
 }
 
 .intro-text {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 
 .intro-role {
@@ -63,10 +63,10 @@ body.portfolio-body {
   align-self: flex-start;
   color: #1a1a1a;
   border-bottom: 1px solid #1a1a1a;
-  padding-bottom: 3px;
+  padding-bottom: 2px;
   text-decoration: none;
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
 
 .resume-link:hover,
@@ -91,24 +91,24 @@ body.portfolio-body {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  margin-top: 16px;
+  gap: 12px;
+  margin-top: 12px;
 }
 
 .experience-role {
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: -0.01em;
 }
 
 .experience-company {
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   font-weight: 600;
-  color: rgba(26, 26, 26, 0.85);
+  color: rgba(26, 26, 26, 0.75);
 }
 
 .experience-meta {
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 400;
   color: rgba(26, 26, 26, 0.45);
 }
@@ -134,8 +134,8 @@ body.portfolio-body {
 }
 
 .experience-note {
-  font-size: 0.9rem;
-  color: rgba(26, 26, 26, 0.7);
+  font-size: 0.84rem;
+  color: rgba(26, 26, 26, 0.65);
 }
 
 .contact-section {
@@ -148,8 +148,8 @@ body.portfolio-body {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  margin-top: 16px;
+  gap: 12px;
+  margin-top: 12px;
 }
 
 .contact-links li {
@@ -159,10 +159,10 @@ body.portfolio-body {
 .contact-link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   text-decoration: none;
   color: inherit;
-  padding: 4px 0;
+  padding: 2px 0;
   border-bottom: 1px solid transparent;
 }
 
@@ -172,12 +172,12 @@ body.portfolio-body {
 }
 
 .contact-icon {
-  width: 20px;
-  height: 20px;
+  width: 18px;
+  height: 18px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.1rem;
+  font-size: 1rem;
   color: #1a1a1a;
 }
 
@@ -191,16 +191,16 @@ body.portfolio-body {
 
 @media (max-width: 880px) {
   .minimal-wrapper {
-    max-width: 720px;
-    padding: 40px 32px 56px;
+    max-width: 680px;
+    padding: 32px 24px 40px;
     display: flex;
     flex-direction: column;
-    gap: 48px;
+    gap: 32px;
     min-height: auto;
   }
 
   .intro-title {
-    font-size: 2rem;
+    font-size: 1.8rem;
   }
 }
 
@@ -222,6 +222,6 @@ body.portfolio-body {
 .experience-meta,
 .experience-note,
 .contact-label {
-  font-size: 0.88rem;
+  font-size: 0.84rem;
 }
 }
