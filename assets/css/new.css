@@ -96,11 +96,20 @@ body.portfolio-body {
 }
 
 .experience-role {
-  font-size: 0.78rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.experience-company {
+  font-size: 0.95rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: rgba(26, 26, 26, 0.55);
+  color: rgba(26, 26, 26, 0.85);
+}
+
+.experience-meta {
+  font-size: 0.82rem;
+  color: rgba(26, 26, 26, 0.6);
 }
 
 .experience-link {
@@ -121,11 +130,6 @@ body.portfolio-body {
 .experience-list-item:last-child .experience-link {
   border-bottom: none;
   padding-bottom: 0;
-}
-
-.experience-name {
-  font-size: 1.05rem;
-  font-weight: 600;
 }
 
 .experience-note {
@@ -213,6 +217,8 @@ body.portfolio-body {
 .intro-role,
 .intro-quote,
 .resume-link,
+.experience-company,
+.experience-meta,
 .experience-note,
 .contact-label {
   font-size: 0.88rem;
