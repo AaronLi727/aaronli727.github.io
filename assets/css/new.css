@@ -46,6 +46,17 @@ body.portfolio-body {
 
 .intro-text {
   font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.intro-role {
+  font-weight: 600;
+}
+
+.intro-quote {
+  color: rgba(26, 26, 26, 0.75);
 }
 
 .resume-link {
@@ -199,6 +210,8 @@ body.portfolio-body {
   }
 
   .intro-text,
+.intro-role,
+.intro-quote,
 .resume-link,
 .experience-note,
 .contact-label {
